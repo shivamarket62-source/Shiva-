@@ -1,0 +1,6 @@
+{
+  "name": "Duel Yard",
+  "description": "Fast-paced top-down tactical gunfight arena game with online friend rooms, local 2-player mode, and solo bot duels.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
